@@ -1,0 +1,61 @@
+### Java ###
+*.class
+*.log
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+
+### Spring Boot ###
+HELP.md
+*.original
+
+### IDE ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Logs ###
+logs/
+*.log
+spring.log
+
+### Temporary files ###
+*.tmp
+*.temp
+*.swp
+*.swo
+
+### Database ###
+*.db
+*.sqlite
+
+### Configuration files (si tienes datos sensibles) ###
+# application-local.properties
+# application-dev.properties
+
+### Node modules (si usas frontend) ###
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
